@@ -58,3 +58,7 @@ npm run deploy
 - **Data** — All show, season, and episode data is provided by [The Movie Database (TMDB)](https://www.themoviedb.org/). This project uses the TMDB API but is not endorsed or certified by TMDB.
 - **Inspiration** — Inspired by Jim Vallandingham's [SeriesHeat](https://vallandingham.me/seriesheat/#/).
 - **Author** — Made by [Waldemar Hujo](https://github.com/mldwr).
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
